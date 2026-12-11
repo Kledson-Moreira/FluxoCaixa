@@ -1,3 +1,4 @@
+
 # FluxoCaixa
 
 Sistema de controle financeiro desenvolvido em Java, com interface de console e persistência em banco de dados SQLite utilizando JDBC.
